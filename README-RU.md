@@ -4,7 +4,8 @@
 
 - Morrow Coffee;
 - APEX Detailing;
-- FORMA ESTATE.
+- FORMA ESTATE;
+- NORD CABIN.
 
 Основные файлы сайта: `index.html`, `services.html`, `main.css` и `script.js`.
 CTA используют Telegram start-параметры `order`, `audit`, `redesign` и

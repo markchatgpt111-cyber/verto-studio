@@ -151,7 +151,7 @@
   let frameRequested = false;
   let lastFrameTime = 0;
   let firstFrame = true;
-  const chapterProgress = [0, .12, .25, .38, .52, .56, .59, .62, .65, .68, .8, .88, 1];
+  const chapterProgress = [0, .12, .25, .38, .50, .54, .58, .62, .66, .69, .72, .82, .90, 1];
   loadingTimeout = window.setTimeout(() => { if (!ready) fallback(); }, 12000);
 
   const render = (timestamp) => {
